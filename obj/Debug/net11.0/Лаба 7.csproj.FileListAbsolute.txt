@@ -1,0 +1,16 @@
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.AssemblyInfoInputs.cache
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.AssemblyInfo.cs
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.csproj.CoreCompileInputs.cache
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.exe
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.deps.json
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.runtimeconfig.json
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.runtimeconfig.dev.json
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.dll
+C:\Cs_Scripts\Лаба 7\bin\Debug\net11.0\Лаба 7.pdb
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.dll
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\refint\Лаба 7.dll
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.pdb
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.genruntimeconfig.cache
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\ref\Лаба 7.dll
+C:\Cs_Scripts\Лаба 7\obj\Debug\net11.0\Лаба 7.csproj.Up2Date
